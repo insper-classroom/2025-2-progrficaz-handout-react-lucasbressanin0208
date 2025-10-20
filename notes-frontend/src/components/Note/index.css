@@ -1,0 +1,78 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  width: 220px;
+  min-height: 180px;
+  word-wrap: break-word;
+  position: relative;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2d2d2d;
+  margin-bottom: 10px;      
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1); 
+  padding-bottom: 4px;
+}
+
+.card-content {
+  flex-grow: 1;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.4;
+  text-align: left;
+  white-space: pre-wrap;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.card a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: rgba(0, 0, 0, 0.6);
+  transition: transform 0.15s ease, color 0.2s ease;
+}
+
+.card a:hover {
+  color: rgba(0, 0, 0, 0.85);
+  transform: scale(1.15);
+}
+
+.card a:active {
+  transform: scale(0.95);
+}
+
+/* Botão de apagar */
+.delete_button {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.delete_button:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+  transform: scale(1.05);
+}
+
+.delete_button:active {
+  transform: scale(0.95);
+}
